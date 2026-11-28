@@ -1,5 +1,5 @@
 # Danube Basin One Health AMR Surveillance Prototype
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24629615.svg)](https://doi.org/10.5281/zenodo.24629615)
 A multi-species computational prototype modeling cross-border Antimicrobial Resistance (AMR) surveillance, federated data privacy, One Health governance routing, and automated regulatory interventions across the Danube River Basin.
 
 ## Project Context & Data Note
